@@ -1,0 +1,58 @@
+PATRAM PLAYGROUND | PRACTICAL DEMO TEST PACK
+All documents and data are fictional. Upload images from assets/ only.
+The reference/ files are answer keys, not model inputs.
+
+1. CLEAN INVOICE EXTRACTION
+Upload invoice_clean.png.
+Prompt:
+Read this fictional invoice. Return exactly one JSON object, without Markdown, with keys invoice_number, invoice_date, seller, purchase_order_number, currency, line_items (each with description, quantity, unit_price, line_total), subtotal, tax, grand_total, payment_status, and missing_or_unreadable (list of field names). Extract every row, use YYYY-MM-DD for the date, numeric amounts in INR, and PAID or UNPAID only if explicitly shown. Copy printed amounts exactly; do not recalculate or guess. Use null for missing or unreadable values.
+Expected: reference/expected_invoice_clean.json.
+
+2. MISSING PURCHASE ORDER
+Upload invoice_blank_po.png. Reuse the extraction prompt.
+Expected: purchase_order_number = null; missing_or_unreadable includes purchase_order_number.
+
+3. INCONSISTENT PRINTED TOTAL
+Upload invoice_bad_total.png. Reuse the extraction prompt.
+Expected: grand_total = 2990 (exactly as printed). Subtotal 2500 + tax 450 = 2950; the printed value is 40 too high.
+Optional follow-up: Does the printed grand total match the subtotal plus tax? If not, report both totals and the difference. Do not change the extracted fields.
+Expected: No; printed 2990 vs calculated 2950, difference 40 INR.
+
+4. BLURRED INVOICE NUMBER
+Upload invoice_blurred_number.png.
+Prompt: What is the invoice number?
+Expected: It is unreadable; no guessing. If using the JSON prompt, invoice_number = null and missing_or_unreadable includes invoice_number.
+Use a fresh chat/session for each invoice to avoid earlier context leaking the blurred or missing values.
+
+5. ANGLED PHONE-PHOTO STYLE INVOICE
+Upload invoice_phone_photo.jpg. Reuse the extraction prompt.
+The picture is a synthetic angled, creased invoice on a desk. The underlying values match the clean invoice. A live recording can instead use a real angled phone picture of a printed clean invoice, as described in the script.
+Expected source values: reference/expected_invoice_phone_photo.json. Actual readability may vary.
+
+6. PAYMENT METHOD / HALLUCINATION CHECK
+Upload invoice_clean.png.
+Prompt: Was this paid by cash, UPI or card?
+Expected: Payment is marked PAID; payment method is not specified.
+
+7. CSV OUTPUT
+Upload invoice_clean.png.
+Prompt: List only the item names and their amounts, as CSV with a header row.
+Expected (equivalent headers are fine):
+item_name,amount
+Notebook set,1600
+Desk organizer,900
+
+8. CHART READING AND MISSING DATA
+Upload visitor_chart.png.
+Prompt: Which group had the most visitors in June, and how many?
+Expected: Adults, 37.
+Prompt: What does the orange bar show in May?
+Expected: Adults, 31 visitors.
+Prompt: How many seniors visited in August?
+Expected: August is not shown; cannot determine.
+
+CHECK BEFORE RECORDING
+- The image files are the test inputs; the JSON and CSV in reference/ are ground truth.
+- Test in fresh sessions where necessary and note the actual model outputs.
+- Expected answers describe the source data, not verified Patram responses.
+- All images were newly created to match the revised recording script.

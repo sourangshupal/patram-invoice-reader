@@ -18,7 +18,7 @@ from PIL import Image
 from patram_client import PROMPT, draft_json, parse_invoice, review_flags, review_status
 
 ASSETS_DIR = Path(__file__).parent / "assets"
-RESPONSES_DIR = Path(__file__).parent / "responses"
+FIXTURES_DIR = Path(__file__).parent / "fixtures"
 FIXTURE_NAMES = [
     "invoice_clean.json",
     "invoice_blank_po.json",
@@ -82,8 +82,11 @@ def _on_fixture_change() -> None:
     """Load a bundled demo fixture into the text area (offline sample data)."""
     choice = st.session_state["fixture_choice"]
     if choice != "— none —":
-        st.session_state["json_text"] = (RESPONSES_DIR / choice).read_text(
+        st.session_state["json_text"] = (FIXTURES_DIR / choice).read_text(
             encoding="utf-8"
+        )
+        st.session_state["json_provenance"] = (
+            f"Synthetic offline fixture: {choice} (not a live model extraction)"
         )
         st.session_state["fixture_choice"] = "— none —"
 
@@ -94,6 +97,9 @@ def _on_json_upload() -> None:
     if uploaded is not None:
         try:
             st.session_state["json_text"] = uploaded.getvalue().decode("utf-8")
+            st.session_state["json_provenance"] = (
+                f"Uploaded JSON file: {uploaded.name} (manual paste, unverified)"
+            )
         except UnicodeDecodeError:
             pass  # Not UTF-8; validation of the pasted text will report it.
 
@@ -108,6 +114,11 @@ with left:
         key="source_upload",
     )
     render_uploaded_invoice(uploaded)
+    # Identity of the current source upload; changing it invalidates any
+    # previous validation result so stale output never survives a swap.
+    st.session_state["source_id"] = (
+        f"{uploaded.name}:{uploaded.size}" if uploaded is not None else ""
+    )
 
 with right:
     st.subheader("Extracted JSON")
@@ -138,9 +149,15 @@ with right:
     # was validated so stale results never show for a new invoice.
     if validate_clicked:
         text = st.session_state.get("json_text", "")
+        source_id = st.session_state.get("source_id", "")
+        provenance = st.session_state.get(
+            "json_provenance", "Manually pasted JSON (unverified)"
+        )
         if not text.strip():
             st.session_state["result"] = {
                 "text": text,
+                "source_id": source_id,
+                "provenance": provenance,
                 "status": "INVALID_JSON_OR_SCHEMA",
                 "error": "Paste a JSON object first.",
                 "flags": [],
@@ -152,6 +169,8 @@ with right:
                 flags = review_flags(invoice)
                 st.session_state["result"] = {
                     "text": text,
+                    "source_id": source_id,
+                    "provenance": provenance,
                     "status": review_status(flags),
                     "error": None,
                     "flags": flags,
@@ -160,6 +179,8 @@ with right:
             except ValueError as exc:
                 st.session_state["result"] = {
                     "text": text,
+                    "source_id": source_id,
+                    "provenance": provenance,
                     "status": "INVALID_JSON_OR_SCHEMA",
                     "error": str(exc),
                     "flags": [],
@@ -167,7 +188,11 @@ with right:
                 }
 
     result = st.session_state.get("result")
-    if result and result["text"] == st.session_state.get("json_text", ""):
+    if (
+        result
+        and result["text"] == st.session_state.get("json_text", "")
+        and result["source_id"] == st.session_state.get("source_id", "")
+    ):
         if result["status"] == "CHECKS_PASSED":
             st.success("CHECKS_PASSED")
         elif result["status"] == "NEEDS_REVIEW":
@@ -175,6 +200,7 @@ with right:
         else:
             st.error("INVALID_JSON_OR_SCHEMA")
 
+        st.caption(f"Source: {result['provenance']}")
         if result["error"]:
             st.code(result["error"], language=None)
         if result["flags"]:

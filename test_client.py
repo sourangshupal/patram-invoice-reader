@@ -23,7 +23,10 @@ from patram_client import (
     review_status,
 )
 
-FIXTURES = Path(__file__).parent / "responses"
+FIXTURES = Path(__file__).parent / "fixtures"
+ADVANCED_GROUND_TRUTH = (
+    Path(__file__).parent / "Patram_Advanced_Challenge_Pack" / "ground_truth"
+)
 
 
 def load_fixture(name: str) -> dict:
@@ -265,6 +268,25 @@ class CliTests(unittest.TestCase):
             code, out, _ = self._run_cli(str(bad))
         self.assertEqual(code, 2)
         self.assertEqual(out.splitlines()[0], "INVALID_JSON_OR_SCHEMA")
+
+
+class AdvancedSchemaBoundaryTests(unittest.TestCase):
+    """Advanced pack ground truths must NOT validate as simple invoices."""
+
+    def test_advanced_ground_truth_rejected_by_simple_parser(self) -> None:
+        for name in ("01_dense_gst_invoice.json", "09_electricity_utility_bill.json"):
+            with self.subTest(advanced_document=name):
+                raw = (ADVANCED_GROUND_TRUTH / name).read_text(encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    parse_invoice(raw)
+
+    def test_advanced_json_produces_no_draft(self) -> None:
+        raw = (ADVANCED_GROUND_TRUTH / "01_dense_gst_invoice.json").read_text(
+            encoding="utf-8"
+        )
+        with self.assertRaises(ValueError):
+            parse_invoice(raw)
+        # Never mislabel an advanced document as a validated simple invoice.
 
 
 if __name__ == "__main__":

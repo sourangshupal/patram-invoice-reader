@@ -16,7 +16,7 @@ import pymupdf
 from streamlit.testing.v1 import AppTest
 
 ROOT = Path(__file__).parent
-FIXTURES = ROOT / "responses"
+FIXTURES = ROOT / "fixtures"
 
 
 def load_fixture(name: str) -> str:
@@ -133,14 +133,34 @@ class AppInteractionTests(unittest.TestCase):
         self.assertFalse(self.at.exception)
         self.assertTrue(self.at.warning)
 
-    def test_fixture_selectbox_loads_offline_sample(self) -> None:
+    def test_fixture_selectbox_loads_offline_sample_with_provenance(self) -> None:
         self.at.selectbox(key="fixture_choice").set_value("invoice_clean.json")
         self.at.run()
         self.assertFalse(self.at.exception)
         self.assertIn("INV-DEMO-102", self.at.session_state["json_text"])
+        self.assertIn("Synthetic offline fixture", self.at.session_state["json_provenance"])
         self.at.button(key="validate_button").click()
         self.at.run()
         self.assertEqual([s.value for s in self.at.success], ["CHECKS_PASSED"])
+        provenance = "\n".join(c.value for c in self.at.caption)
+        self.assertIn("invoice_clean.json", provenance)
+        self.assertIn("not a live model extraction", provenance)
+
+    def test_changing_source_upload_clears_stale_result(self) -> None:
+        self._paste_and_validate(load_fixture("invoice_clean.json"))
+        self.assertTrue(self.at.success)
+        # Swap the source invoice without touching the JSON: the previous
+        # status/draft must clear even though the JSON text is unchanged.
+        self.at.file_uploader(key="source_upload").upload(
+            "invoice_blank_po.png",
+            (ROOT / "assets" / "invoice_blank_po.png").read_bytes(),
+            "image/png",
+        )
+        self.at.run()
+        self.assertFalse(self.at.exception)
+        self.assertFalse(self.at.success)
+        self.assertFalse(self.at.warning)
+        self.assertEqual(len(self.at.download_button), 0)
 
     def test_fresh_app_is_paste_mode_without_credentials(self) -> None:
         caption = self.at.caption[0].value
