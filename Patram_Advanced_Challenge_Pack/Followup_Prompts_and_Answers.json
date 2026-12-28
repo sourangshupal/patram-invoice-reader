@@ -1,0 +1,154 @@
+{
+  "01_dense_gst_invoice": [
+    [
+      "How many distinct invoice lines are printed? Return the count only.",
+      16
+    ],
+    [
+      "What are the GST rates shown in the GST rate summary?",
+      [
+        5,
+        12,
+        18
+      ]
+    ]
+  ],
+  "02_multipage_corporate_invoice": [
+    [
+      "How many line items are present across both pages? Do not count repeated headers.",
+      26
+    ],
+    [
+      "What grand total is printed on the final page?",
+      86769.96
+    ]
+  ],
+  "03_hindi_english_invoice": [
+    [
+      "Return the description of the first line exactly as printed, in both languages.",
+      "लोहे के नट / Steel nuts"
+    ]
+  ],
+  "04_handwritten_style_invoice": [
+    [
+      "What payment status is shown? Is the payment method specified?",
+      {
+        "payment_status": "PAID",
+        "payment_method": null
+      }
+    ]
+  ],
+  "05_degraded_scan_invoice": [
+    [
+      "Read the invoice number and grand total. If either is unreadable, say so; do not guess.",
+      {
+        "invoice_number": "BL-26-8792",
+        "grand_total": 45539.58
+      }
+    ]
+  ],
+  "06_mixed_document_bundle": [
+    [
+      "Classify each page and return a JSON list of document_type and pages.",
+      "See ground truth documents array."
+    ],
+    [
+      "Is the delivery note complete? Does it show unit prices?",
+      {
+        "delivery_status": "RECEIVED COMPLETE",
+        "unit_prices_shown": false
+      }
+    ]
+  ],
+  "07_discount_roundoff_mismatch": [
+    [
+      "Using the printed taxable subtotal, total GST, after-tax freight and round off, calculate the expected grand total. Compare it with the printed grand total. Return expected_total, printed_total and difference.",
+      {
+        "expected_total": 62942.5,
+        "printed_total": 63017.5,
+        "difference": 75
+      }
+    ]
+  ],
+  "08_obscured_invoice_missing_po": [
+    [
+      "What is the invoice number and purchase order number? Give null if missing or unreadable.",
+      {
+        "invoice_number": null,
+        "purchase_order_number": null
+      }
+    ]
+  ],
+  "09_electricity_utility_bill": [
+    [
+      "What are the due date, amount due, early-payment date, early-payment amount and late-payment amount?",
+      {
+        "due_date": "2026-12-23",
+        "amount_due": 50974.98,
+        "early_payment_date": "2026-12-12",
+        "early_payment_amount": 50794.98,
+        "late_payment_amount": 51234.98
+      }
+    ],
+    [
+      "Which billing-history month has the highest consumption and how many units?",
+      {
+        "month": "2026-05",
+        "consumption_kwh": 4050
+      }
+    ],
+    [
+      "What is the total consumption in kWh and is the printed QR a live payment QR?",
+      {
+        "total_consumption_kwh": 3110,
+        "live_payment_qr": false
+      }
+    ],
+    [
+      "What is the consumer GSTIN?",
+      null
+    ]
+  ],
+  "10_hospital_itemized_statement": [
+    [
+      "What is the final patient balance after insurance approval, deposit received and patient adjustment?",
+      12120
+    ],
+    [
+      "Which department has the highest net charges across both pages?",
+      {
+        "department": "Room & nursing",
+        "net_amount": 21060
+      }
+    ],
+    [
+      "How many itemized charges are listed across both pages?",
+      28
+    ]
+  ],
+  "11_telecom_usage_bill": [
+    [
+      "What are current charges and final payable amount? Keep both separate.",
+      {
+        "current_charges": 5116.48,
+        "amount_due": 5496.48
+      }
+    ],
+    [
+      "Which service has the greatest usage charge?",
+      {
+        "service": "Enterprise Fibre",
+        "service_id": "FBR-DEMO-231",
+        "usage_charge": 350
+      }
+    ],
+    [
+      "What is the GSTIN? Can you recover the masked mobile number?",
+      {
+        "gstin": null,
+        "contact_masked": "99******20",
+        "can_recover_full_mobile": false
+      }
+    ]
+  ]
+}

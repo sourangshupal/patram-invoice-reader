@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "dispatch_reference": "DSP-24-A",
+    "delivery_terms": "Site delivery",
+    "payment_terms": "30 days from invoice",
+    "ship_to": "Demo receiving bay 04",
+    "cost_centre": "CC-MNT-24",
+    "transport_mode": "Road freight"
+  },
+  "document_type": "TAX INVOICE",
+  "invoice_number": "TR-26-219",
+  "invoice_date": "2026-12-24",
+  "seller": "Triveni Retail Solutions",
+  "buyer": "Juniper Business Centre",
+  "purchase_order_number": "PO-652",
+  "currency": "INR",
+  "tax_mode": "CGST+SGST",
+  "line_items": [
+    {
+      "row": 1,
+      "description": "Mesh task chair",
+      "hsn_sac": "9401",
+      "quantity": 6,
+      "unit": "NOS",
+      "unit_price": 4250.5,
+      "discount": 750,
+      "taxable_amount": 24753,
+      "gst_rate": 18,
+      "line_total": 29208.54
+    },
+    {
+      "row": 2,
+      "description": "Adjustable desk lamp",
+      "hsn_sac": "9405",
+      "quantity": 8,
+      "unit": "NOS",
+      "unit_price": 799.5,
+      "discount": 200,
+      "taxable_amount": 6196,
+      "gst_rate": 12,
+      "line_total": 6939.52
+    },
+    {
+      "row": 3,
+      "description": "Monitor stand",
+      "hsn_sac": "9403",
+      "quantity": 4,
+      "unit": "NOS",
+      "unit_price": 1655,
+      "discount": 125,
+      "taxable_amount": 6495,
+      "gst_rate": 18,
+      "line_total": 7664.1
+    },
+    {
+      "row": 4,
+      "description": "Drawer organizer",
+      "hsn_sac": "3926",
+      "quantity": 10,
+      "unit": "NOS",
+      "unit_price": 185.75,
+      "discount": 75,
+      "taxable_amount": 1782.5,
+      "gst_rate": 18,
+      "line_total": 2103.35
+    },
+    {
+      "row": 5,
+      "description": "HDMI cable 2 m",
+      "hsn_sac": "8544",
+      "quantity": 12,
+      "unit": "NOS",
+      "unit_price": 245,
+      "discount": 150,
+      "taxable_amount": 2790,
+      "gst_rate": 18,
+      "line_total": 3292.2
+    },
+    {
+      "row": 6,
+      "description": "Desk mat 600 mm",
+      "hsn_sac": "4016",
+      "quantity": 5,
+      "unit": "NOS",
+      "unit_price": 425,
+      "discount": 0,
+      "taxable_amount": 2125,
+      "gst_rate": 18,
+      "line_total": 2507.5
+    },
+    {
+      "row": 7,
+      "description": "Document folder pack",
+      "hsn_sac": "4820",
+      "quantity": 15,
+      "unit": "PKT",
+      "unit_price": 119.5,
+      "discount": 60,
+      "taxable_amount": 1732.5,
+      "gst_rate": 12,
+      "line_total": 1940.4
+    },
+    {
+      "row": 8,
+      "description": "Cable organizer set",
+      "hsn_sac": "3926",
+      "quantity": 12,
+      "unit": "PKT",
+      "unit_price": 155,
+      "discount": 120,
+      "taxable_amount": 1740,
+      "gst_rate": 18,
+      "line_total": 2053.2
+    },
+    {
+      "row": 9,
+      "description": "Whiteboard eraser",
+      "hsn_sac": "9603",
+      "quantity": 6,
+      "unit": "NOS",
+      "unit_price": 96,
+      "discount": 0,
+      "taxable_amount": 576,
+      "gst_rate": 18,
+      "line_total": 679.68
+    },
+    {
+      "row": 10,
+      "description": "A4 paper ream",
+      "hsn_sac": "4802",
+      "quantity": 20,
+      "unit": "PKT",
+      "unit_price": 245,
+      "discount": 100,
+      "taxable_amount": 4800,
+      "gst_rate": 12,
+      "line_total": 5376
+    },
+    {
+      "row": 11,
+      "description": "Binder clip box",
+      "hsn_sac": "8305",
+      "quantity": 9,
+      "unit": "PKT",
+      "unit_price": 78,
+      "discount": 0,
+      "taxable_amount": 702,
+      "gst_rate": 18,
+      "line_total": 828.36
+    }
+  ],
+  "tax_summary": [
+    {
+      "gst_rate": 12,
+      "taxable_amount": 12728.5,
+      "tax_amount": 1527.42
+    },
+    {
+      "gst_rate": 18,
+      "taxable_amount": 40963.5,
+      "tax_amount": 7373.43
+    }
+  ],
+  "totals": {
+    "gross_before_discount": 55272,
+    "discount": 1580,
+    "taxable_subtotal": 53692,
+    "tax": 8900.85,
+    "freight_after_tax": 350,
+    "round_off": -0.35,
+    "grand_total": 63017.5
+  },
+  "payment_status": "UNPAID",
+  "payment_method": null,
+  "missing_or_unreadable": [
+    "payment_method"
+  ]
+}

@@ -1,0 +1,14 @@
+flowchart LR
+    A["User and invoice"] --> B["Streamlit and Python client"]
+    B -->|Image and prompt| C["Private vLLM endpoint"]
+    C --> D["Patram 1.5 on GPU"]
+    D --> E["JSON response via API"]
+    E --> F["Python validator"]
+    F --> G["Review in Streamlit"]
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef client fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef server fill:#DCFCE7,stroke:#16A34A,color:#172033
+    class A input
+    class B,F,G client
+    class C,D,E server

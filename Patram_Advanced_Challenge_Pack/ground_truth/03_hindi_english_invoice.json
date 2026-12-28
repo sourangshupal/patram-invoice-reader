@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "dispatch_reference": "DSP-20-A",
+    "delivery_terms": "Site delivery",
+    "payment_terms": "30 days from invoice",
+    "ship_to": "Demo receiving bay 04",
+    "cost_centre": "CC-MNT-20",
+    "transport_mode": "Road freight"
+  },
+  "document_type": "TAX INVOICE",
+  "invoice_number": "SH/26/0371",
+  "invoice_date": "2026-12-20",
+  "seller": "Sahyog Hardware",
+  "buyer": "Narmada Workshop",
+  "purchase_order_number": "PO-271",
+  "currency": "INR",
+  "tax_mode": "CGST+SGST",
+  "line_items": [
+    {
+      "row": 1,
+      "description": "लोहे के नट / Steel nuts",
+      "hsn_sac": "7318",
+      "quantity": 60,
+      "unit": "NOS",
+      "unit_price": 8.5,
+      "discount": 0,
+      "taxable_amount": 510,
+      "gst_rate": 18,
+      "line_total": 601.8
+    },
+    {
+      "row": 2,
+      "description": "केबल / Cable 2.5 mm",
+      "hsn_sac": "8544",
+      "quantity": 30,
+      "unit": "M",
+      "unit_price": 45,
+      "discount": 0,
+      "taxable_amount": 1350,
+      "gst_rate": 18,
+      "line_total": 1593
+    },
+    {
+      "row": 3,
+      "description": "सुरक्षा दस्ताने / Gloves",
+      "hsn_sac": "4015",
+      "quantity": 10,
+      "unit": "PAIR",
+      "unit_price": 142,
+      "discount": 0,
+      "taxable_amount": 1420,
+      "gst_rate": 12,
+      "line_total": 1590.4
+    },
+    {
+      "row": 4,
+      "description": "प्लास्टिक पाइप / Pipe",
+      "hsn_sac": "3917",
+      "quantity": 12,
+      "unit": "M",
+      "unit_price": 115,
+      "discount": 0,
+      "taxable_amount": 1380,
+      "gst_rate": 18,
+      "line_total": 1628.4
+    },
+    {
+      "row": 5,
+      "description": "कपड़ा / Cloth pack",
+      "hsn_sac": "6307",
+      "quantity": 8,
+      "unit": "PKT",
+      "unit_price": 96,
+      "discount": 0,
+      "taxable_amount": 768,
+      "gst_rate": 5,
+      "line_total": 806.4
+    },
+    {
+      "row": 6,
+      "description": "पेंचकस / Screwdriver",
+      "hsn_sac": "8205",
+      "quantity": 5,
+      "unit": "NOS",
+      "unit_price": 120,
+      "discount": 0,
+      "taxable_amount": 600,
+      "gst_rate": 18,
+      "line_total": 708
+    },
+    {
+      "row": 7,
+      "description": "बल्ब / LED bulb",
+      "hsn_sac": "8539",
+      "quantity": 18,
+      "unit": "NOS",
+      "unit_price": 95,
+      "discount": 0,
+      "taxable_amount": 1710,
+      "gst_rate": 12,
+      "line_total": 1915.2
+    },
+    {
+      "row": 8,
+      "description": "पैकिंग बॉक्स / Box",
+      "hsn_sac": "4819",
+      "quantity": 15,
+      "unit": "NOS",
+      "unit_price": 36,
+      "discount": 0,
+      "taxable_amount": 540,
+      "gst_rate": 12,
+      "line_total": 604.8
+    },
+    {
+      "row": 9,
+      "description": "तार क्लिप / Wire clips",
+      "hsn_sac": "3926",
+      "quantity": 35,
+      "unit": "NOS",
+      "unit_price": 7,
+      "discount": 0,
+      "taxable_amount": 245,
+      "gst_rate": 18,
+      "line_total": 289.1
+    },
+    {
+      "row": 10,
+      "description": "रिंच / Wrench",
+      "hsn_sac": "8204",
+      "quantity": 4,
+      "unit": "NOS",
+      "unit_price": 360,
+      "discount": 0,
+      "taxable_amount": 1440,
+      "gst_rate": 18,
+      "line_total": 1699.2
+    },
+    {
+      "row": 11,
+      "description": "फ्यूज / Fuse",
+      "hsn_sac": "8536",
+      "quantity": 12,
+      "unit": "NOS",
+      "unit_price": 45,
+      "discount": 0,
+      "taxable_amount": 540,
+      "gst_rate": 18,
+      "line_total": 637.2
+    },
+    {
+      "row": 12,
+      "description": "कागज / Paper pack",
+      "hsn_sac": "4802",
+      "quantity": 5,
+      "unit": "PKT",
+      "unit_price": 225,
+      "discount": 0,
+      "taxable_amount": 1125,
+      "gst_rate": 12,
+      "line_total": 1260
+    }
+  ],
+  "tax_summary": [
+    {
+      "gst_rate": 5,
+      "taxable_amount": 768,
+      "tax_amount": 38.4
+    },
+    {
+      "gst_rate": 12,
+      "taxable_amount": 4795,
+      "tax_amount": 575.4
+    },
+    {
+      "gst_rate": 18,
+      "taxable_amount": 6065,
+      "tax_amount": 1091.7
+    }
+  ],
+  "totals": {
+    "gross_before_discount": 11628,
+    "discount": 0,
+    "taxable_subtotal": 11628,
+    "tax": 1705.5,
+    "freight_after_tax": 0,
+    "round_off": 0,
+    "grand_total": 13333.5
+  },
+  "payment_status": "PAID",
+  "payment_method": null,
+  "missing_or_unreadable": [
+    "payment_method"
+  ]
+}

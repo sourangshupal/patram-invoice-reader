@@ -1,0 +1,18 @@
+flowchart LR
+    A["Raw invoice JSON"] --> B{"Pydantic schema valid?"}
+    B -->|Yes| C["Check missing fields and totals"]
+    B -->|No| F["Invalid response - review"]
+    C --> D{"Any review flags?"}
+    D -->|No| E["CHECKS_PASSED"]
+    D -->|Yes| G["NEEDS_REVIEW"]
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef logic fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef choice fill:#FFF1D6,stroke:#C47B16,color:#172033
+    classDef output fill:#DCFCE7,stroke:#16A34A,color:#172033
+    classDef review fill:#FEE2E2,stroke:#DC2626,color:#172033
+    class A input
+    class C logic
+    class B,D choice
+    class E output
+    class F,G review

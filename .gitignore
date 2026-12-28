@@ -4,3 +4,5 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 .DS_Store
+# Redundant duplicate of the extracted Patram_Advanced_Challenge_Pack/page_images/ PNGs
+Patram_Advanced_Challenge_Pack/page_images.zip

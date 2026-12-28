@@ -144,7 +144,15 @@ class AppInteractionTests(unittest.TestCase):
 
     def test_fresh_app_is_paste_mode_without_credentials(self) -> None:
         caption = self.at.caption[0].value
-        self.assertIn("Paste Playground JSON", caption)
+        self.assertIn("Manual Playground JSON — No API Key Required", caption)
+
+    def test_mode_selectbox_offers_paste_playground_json(self) -> None:
+        mode = self.at.selectbox(key="mode")
+        self.assertEqual(mode.value, "Paste Playground JSON")
+        self.assertEqual(mode.options, ["Paste Playground JSON"])
+        mode.set_value("Paste Playground JSON")
+        self.at.run()
+        self.assertFalse(self.at.exception)
 
 
 if __name__ == "__main__":

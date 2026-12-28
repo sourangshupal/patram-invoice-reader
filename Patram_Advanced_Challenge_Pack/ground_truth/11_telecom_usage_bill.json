@@ -1,0 +1,381 @@
+{
+  "document_type": "TELECOM TAX BILL",
+  "provider": "Horizon Link Communications",
+  "bill_number": "HL-DEMO-261201",
+  "page_count": 2,
+  "account": {
+    "account_number": "HL-AC-DEMO-0881",
+    "customer_name": "Demo Lakeside Services",
+    "billing_address": "Unit 19, Example Business Park",
+    "contact_masked": "99******20",
+    "email_masked": "ops.****@example.invalid",
+    "gstin": null,
+    "billing_period_start": "2026-11-01",
+    "billing_period_end": "2026-11-30",
+    "bill_date": "2026-12-01",
+    "due_date": "2026-12-18",
+    "currency": "INR"
+  },
+  "service_summary": [
+    {
+      "service": "Enterprise Fibre",
+      "service_id": "FBR-DEMO-231",
+      "plan": "Business Fibre 300",
+      "recurring_charge": 1899,
+      "usage_charge": 350,
+      "one_time_charge": 125,
+      "subtotal": 2374
+    },
+    {
+      "service": "Voice service",
+      "service_id": "99******20",
+      "plan": "Office Voice 399",
+      "recurring_charge": 399,
+      "usage_charge": 125,
+      "one_time_charge": 40,
+      "subtotal": 564
+    },
+    {
+      "service": "Mobile line A",
+      "service_id": "98******41",
+      "plan": "Business Mobile 549",
+      "recurring_charge": 549,
+      "usage_charge": 240,
+      "one_time_charge": 0,
+      "subtotal": 789
+    },
+    {
+      "service": "Mobile line B",
+      "service_id": "98******72",
+      "plan": "Business Mobile 549",
+      "recurring_charge": 549,
+      "usage_charge": 180,
+      "one_time_charge": 30,
+      "subtotal": 759
+    }
+  ],
+  "totals": {
+    "service_subtotal": 4486,
+    "service_credit": -150,
+    "taxable_amount": 4336,
+    "cgst_rate": 9,
+    "sgst_rate": 9,
+    "cgst_amount": 390.24,
+    "sgst_amount": 390.24,
+    "current_charges": 5116.48,
+    "previous_balance": 1830,
+    "payment_received": -1500,
+    "late_charge": 50,
+    "amount_due": 5496.48
+  },
+  "billing_history": [
+    {
+      "period": "2026-10",
+      "bill_amount": 1830,
+      "payment_received": 1500
+    },
+    {
+      "period": "2026-09",
+      "bill_amount": 4270,
+      "payment_received": 4270
+    },
+    {
+      "period": "2026-08",
+      "bill_amount": 4190,
+      "payment_received": 4190
+    },
+    {
+      "period": "2026-07",
+      "bill_amount": 4390,
+      "payment_received": 4390
+    },
+    {
+      "period": "2026-06",
+      "bill_amount": 4090,
+      "payment_received": 4090
+    },
+    {
+      "period": "2026-05",
+      "bill_amount": 4250,
+      "payment_received": 4250
+    },
+    {
+      "period": "2026-04",
+      "bill_amount": 4100,
+      "payment_received": 4100
+    },
+    {
+      "period": "2026-03",
+      "bill_amount": 3990,
+      "payment_received": 3990
+    }
+  ],
+  "service_allowance": [
+    {
+      "service_id": "FBR-DEMO-231",
+      "allowance": "Unlimited",
+      "used": "35 GB chargeable excess"
+    },
+    {
+      "service_id": "99******20",
+      "allowance": "500 min",
+      "used": "50 min chargeable excess"
+    },
+    {
+      "service_id": "98******41",
+      "allowance": "40 GB",
+      "used": "20 min international"
+    },
+    {
+      "service_id": "98******72",
+      "allowance": "30 GB",
+      "used": "12 GB chargeable excess"
+    }
+  ],
+  "service_contracts": [
+    {
+      "service_id": "FBR-DEMO-231",
+      "activation_date": "2025-03-12",
+      "status": "Active",
+      "billing_cycle": "Monthly"
+    },
+    {
+      "service_id": "99******20",
+      "activation_date": "2025-05-08",
+      "status": "Active",
+      "billing_cycle": "Monthly"
+    },
+    {
+      "service_id": "98******41",
+      "activation_date": "2025-07-01",
+      "status": "Active",
+      "billing_cycle": "Monthly"
+    },
+    {
+      "service_id": "98******72",
+      "activation_date": "2026-02-16",
+      "status": "Active",
+      "billing_cycle": "Monthly"
+    }
+  ],
+  "usage_details": [
+    {
+      "row": 1,
+      "date": "2026-11-01",
+      "service_id": "FBR-DEMO-231",
+      "usage_type": "Fibre excess usage",
+      "quantity": 9,
+      "unit": "GB",
+      "rate": 10,
+      "amount": 90
+    },
+    {
+      "row": 2,
+      "date": "2026-11-03",
+      "service_id": "FBR-DEMO-231",
+      "usage_type": "Fibre excess usage",
+      "quantity": 8,
+      "unit": "GB",
+      "rate": 10,
+      "amount": 80
+    },
+    {
+      "row": 3,
+      "date": "2026-11-05",
+      "service_id": "FBR-DEMO-231",
+      "usage_type": "Fibre excess usage",
+      "quantity": 10,
+      "unit": "GB",
+      "rate": 10,
+      "amount": 100
+    },
+    {
+      "row": 4,
+      "date": "2026-11-07",
+      "service_id": "FBR-DEMO-231",
+      "usage_type": "Fibre excess usage",
+      "quantity": 8,
+      "unit": "GB",
+      "rate": 10,
+      "amount": 80
+    },
+    {
+      "row": 5,
+      "date": "2026-11-09",
+      "service_id": "99******20",
+      "usage_type": "Domestic voice",
+      "quantity": 12,
+      "unit": "min",
+      "rate": 2.5,
+      "amount": 30
+    },
+    {
+      "row": 6,
+      "date": "2026-11-11",
+      "service_id": "99******20",
+      "usage_type": "Domestic voice",
+      "quantity": 14,
+      "unit": "min",
+      "rate": 2.5,
+      "amount": 35
+    },
+    {
+      "row": 7,
+      "date": "2026-11-13",
+      "service_id": "99******20",
+      "usage_type": "Domestic voice",
+      "quantity": 10,
+      "unit": "min",
+      "rate": 2.5,
+      "amount": 25
+    },
+    {
+      "row": 8,
+      "date": "2026-11-15",
+      "service_id": "99******20",
+      "usage_type": "Domestic voice",
+      "quantity": 14,
+      "unit": "min",
+      "rate": 2.5,
+      "amount": 35
+    },
+    {
+      "row": 9,
+      "date": "2026-11-17",
+      "service_id": "98******41",
+      "usage_type": "International voice",
+      "quantity": 3,
+      "unit": "min",
+      "rate": 12,
+      "amount": 36
+    },
+    {
+      "row": 10,
+      "date": "2026-11-19",
+      "service_id": "98******41",
+      "usage_type": "International voice",
+      "quantity": 5,
+      "unit": "min",
+      "rate": 12,
+      "amount": 60
+    },
+    {
+      "row": 11,
+      "date": "2026-11-21",
+      "service_id": "98******41",
+      "usage_type": "International voice",
+      "quantity": 6,
+      "unit": "min",
+      "rate": 12,
+      "amount": 72
+    },
+    {
+      "row": 12,
+      "date": "2026-11-23",
+      "service_id": "98******41",
+      "usage_type": "International voice",
+      "quantity": 6,
+      "unit": "min",
+      "rate": 12,
+      "amount": 72
+    },
+    {
+      "row": 13,
+      "date": "2026-11-25",
+      "service_id": "98******72",
+      "usage_type": "Extra data",
+      "quantity": 2,
+      "unit": "GB",
+      "rate": 15,
+      "amount": 30
+    },
+    {
+      "row": 14,
+      "date": "2026-11-27",
+      "service_id": "98******72",
+      "usage_type": "Extra data",
+      "quantity": 3,
+      "unit": "GB",
+      "rate": 15,
+      "amount": 45
+    },
+    {
+      "row": 15,
+      "date": "2026-11-29",
+      "service_id": "98******72",
+      "usage_type": "Extra data",
+      "quantity": 4,
+      "unit": "GB",
+      "rate": 15,
+      "amount": 60
+    },
+    {
+      "row": 16,
+      "date": "2026-11-30",
+      "service_id": "98******72",
+      "usage_type": "Extra data",
+      "quantity": 3,
+      "unit": "GB",
+      "rate": 15,
+      "amount": 45
+    }
+  ],
+  "one_time_charges": [
+    {
+      "service_id": "FBR-DEMO-231",
+      "description": "Router replacement",
+      "amount": 125
+    },
+    {
+      "service_id": "99******20",
+      "description": "Feature enablement",
+      "amount": 40
+    },
+    {
+      "service_id": "98******72",
+      "description": "SIM replacement",
+      "amount": 30
+    }
+  ],
+  "ledger": [
+    {
+      "date": "2026-11-12",
+      "reference": "CR-DEMO-149",
+      "description": "Service credit",
+      "amount": -150
+    },
+    {
+      "date": "2026-11-15",
+      "reference": "PAY-DEMO-103",
+      "description": "Previous balance payment",
+      "amount": -1500
+    },
+    {
+      "date": "2026-11-30",
+      "reference": "LATE-DEMO-021",
+      "description": "Late charge",
+      "amount": 50
+    }
+  ],
+  "usage_summary": [
+    {
+      "service_id": "FBR-DEMO-231",
+      "amount": 350
+    },
+    {
+      "service_id": "99******20",
+      "amount": 125
+    },
+    {
+      "service_id": "98******41",
+      "amount": 240
+    },
+    {
+      "service_id": "98******72",
+      "amount": 180
+    }
+  ],
+  "missing_or_unreadable": [
+    "account.gstin"
+  ]
+}

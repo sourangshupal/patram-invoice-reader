@@ -1,0 +1,13 @@
+flowchart LR
+    A["Document image"] --> B["SigLIP2 vision encoder"]
+    B --> C["Visual representation"]
+    C --> E["OLMo 3 language decoder"]
+    D["Text instruction"] --> E
+    E --> F["Text, Markdown or JSON"]
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef model fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef output fill:#DCFCE7,stroke:#16A34A,color:#172033
+    class A,D input
+    class B,C,E model
+    class F output

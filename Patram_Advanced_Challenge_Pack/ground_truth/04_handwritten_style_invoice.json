@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "dispatch_reference": "DSP-21-A",
+    "payment_terms": "30 days from invoice"
+  },
+  "document_type": "TAX INVOICE",
+  "invoice_number": "MW-2026-087",
+  "invoice_date": "2026-12-21",
+  "seller": "Meadow Workshop Supply",
+  "buyer": "Hillview Fabricators",
+  "purchase_order_number": "PO-039",
+  "currency": "INR",
+  "tax_mode": "CGST+SGST",
+  "line_items": [
+    {
+      "row": 1,
+      "description": "Cutting disc 4 inch",
+      "hsn_sac": "6804",
+      "quantity": 12,
+      "unit": "NOS",
+      "unit_price": 48,
+      "taxable_amount": 576,
+      "gst_rate": 18,
+      "line_total": 679.68
+    },
+    {
+      "row": 2,
+      "description": "Grinding wheel 7 inch",
+      "hsn_sac": "6804",
+      "quantity": 5,
+      "unit": "NOS",
+      "unit_price": 220,
+      "taxable_amount": 1100,
+      "gst_rate": 18,
+      "line_total": 1298
+    },
+    {
+      "row": 3,
+      "description": "Welding rod 3.15 mm",
+      "hsn_sac": "8311",
+      "quantity": 6,
+      "unit": "PKT",
+      "unit_price": 430,
+      "taxable_amount": 2580,
+      "gst_rate": 18,
+      "line_total": 3044.4
+    },
+    {
+      "row": 4,
+      "description": "Safety goggles",
+      "hsn_sac": "9004",
+      "quantity": 4,
+      "unit": "NOS",
+      "unit_price": 125,
+      "taxable_amount": 500,
+      "gst_rate": 18,
+      "line_total": 590
+    },
+    {
+      "row": 5,
+      "description": "Cotton waste bag",
+      "hsn_sac": "6307",
+      "quantity": 3,
+      "unit": "PKT",
+      "unit_price": 120,
+      "taxable_amount": 360,
+      "gst_rate": 5,
+      "line_total": 378
+    },
+    {
+      "row": 6,
+      "description": "Hand brush",
+      "hsn_sac": "9603",
+      "quantity": 8,
+      "unit": "NOS",
+      "unit_price": 65,
+      "taxable_amount": 520,
+      "gst_rate": 18,
+      "line_total": 613.6
+    },
+    {
+      "row": 7,
+      "description": "Marker pen",
+      "hsn_sac": "9608",
+      "quantity": 10,
+      "unit": "NOS",
+      "unit_price": 28,
+      "taxable_amount": 280,
+      "gst_rate": 18,
+      "line_total": 330.4
+    },
+    {
+      "row": 8,
+      "description": "Oil can 500 ml",
+      "hsn_sac": "7323",
+      "quantity": 4,
+      "unit": "NOS",
+      "unit_price": 185,
+      "taxable_amount": 740,
+      "gst_rate": 18,
+      "line_total": 873.2
+    },
+    {
+      "row": 9,
+      "description": "Measuring tape 5 m",
+      "hsn_sac": "9017",
+      "quantity": 4,
+      "unit": "NOS",
+      "unit_price": 140,
+      "taxable_amount": 560,
+      "gst_rate": 18,
+      "line_total": 660.8
+    }
+  ],
+  "tax_summary": [
+    {
+      "gst_rate": 5,
+      "taxable_amount": 360,
+      "tax_amount": 18
+    },
+    {
+      "gst_rate": 18,
+      "taxable_amount": 6856,
+      "tax_amount": 1234.08
+    }
+  ],
+  "totals": {
+    "gross_before_discount": 7216,
+    "discount": 0,
+    "taxable_subtotal": 7216,
+    "tax": 1252.08,
+    "freight_after_tax": 0,
+    "round_off": 0,
+    "grand_total": 8468.08
+  },
+  "payment_status": "PAID",
+  "payment_method": null,
+  "missing_or_unreadable": [
+    "payment_method"
+  ]
+}

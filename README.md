@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/pydantic-v2-e92063?logo=pydantic&logoColor=white" alt="Pydantic v2">
   <img src="https://img.shields.io/badge/streamlit-app-ff4b4b?logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/uv-managed-6f42c1?logo=astral&logoColor=white" alt="uv managed">
-  <img src="https://img.shields.io/badge/tests-46%20passing-brightgreen" alt="46 tests passing">
+  <img src="https://img.shields.io/badge/tests-54%20passing-brightgreen" alt="54 tests passing">
   <img src="https://img.shields.io/badge/network-offline%20at%20runtime-success" alt="Offline at runtime">
 </p>
 
@@ -21,8 +21,10 @@
   <a href="#-getting-the-json-manual-playground-step">🤖 Playground Prompt</a> •
   <a href="#-cli">💻 CLI</a> •
   <a href="#-streamlit-app">🖥️ App</a> •
+  <a href="#-advanced-demo-pack-sections-46">📦 Advanced Pack</a> •
   <a href="#-fixture-provenance-important">⚠️ Provenance</a> •
-  <a href="#-what-the-checks-do-and-dont-do">🧠 How It Works</a>
+  <a href="#-what-the-checks-do-and-dont-do">🧠 How It Works</a> •
+  <a href="#-recording-instructions">🎬 Recording</a>
 </p>
 
 ---
@@ -58,10 +60,10 @@ uv lock --check
 uv run python --version  # expect 3.13.x
 ```
 
-Run the test suite (46 tests — schema, parser, review logic, CLI, and Streamlit interactions):
+Run the test suite (54 tests — schema, parser, review logic, CLI, Streamlit interactions, and pack integrity):
 
 ```bash
-uv run python -m unittest -v test_client.py test_live_responses.py test_app.py
+uv run python -m unittest -v test_client.py test_live_responses.py test_app.py test_pack.py
 ```
 
 Launch the app:
@@ -125,6 +127,8 @@ uv run streamlit run app.py   # open the printed URL, usually http://localhost:8
 | Multi-page, corrupt or unsupported files → friendly ⚠️ warning | Click the big **Validate invoice** button |
 | Nothing written to disk · nothing OCR'd | Result + draft JSON + ⬇️ download appear below |
 
+**Mode:** the app is labelled **"Manual Playground JSON — No API Key Required"** and ships with a single mode, `Paste Playground JSON` — there is no API mode, and no calls leave your machine.
+
 **Statuses:**
 
 - 🟢 `CHECKS_PASSED` — schema valid, no review flags.
@@ -140,7 +144,35 @@ uv run streamlit run app.py   # open the printed URL, usually http://localhost:8
 
 <!-- 💡 Recording tip: add a screenshot of the two-column UI here before publishing the video. -->
 
+## 📦 Advanced demo pack (Sections 4–6)
+
+`Patram_Advanced_Challenge_Pack/` ships **11 fictional advanced documents** for
+the Patram Playground demonstrations in the recording script — **Playground
+material only**; their richer schemas (discounts, tax-inclusive line totals,
+freight, round-off, nested bills) are **deliberately not** forced into the
+simple invoice validator, which stays minimal for Sections 7–8.
+
+| # | Document | Challenge | Prompt · Answer key |
+|---|---|---|---|
+| 01 | `documents/01_dense_gst_invoice.png` | 16 rows, several GST rates, dense fields | `prompts/01_…txt` · `ground_truth/01_…json` |
+| 02 | `documents/02_multipage_corporate_invoice.pdf` | 26 rows over two pages; repeated headers | `prompts/02_…` · `ground_truth/02_…` |
+| 03 | `documents/03_hindi_english_invoice.png` | Code-mixed Hindi/English descriptions | `prompts/03_…` · `ground_truth/03_…` |
+| 04 | `documents/04_handwritten_style_invoice.png` | Simulated handwritten form and PAID stamp | `prompts/04_…` · `ground_truth/04_…` |
+| 05 | `documents/05_degraded_scan_invoice.png` | Tilt, fold, scan noise and faint text | `prompts/05_…` · `ground_truth/05_…` |
+| 06 | `documents/06_mixed_document_bundle.pdf` | Purchase order + invoice + delivery note packet | `prompts/06_…` · `ground_truth/06_…` |
+| 07 | `documents/07_discount_roundoff_mismatch.png` | Discounts, freight, round-off, intentional ₹75 error | `prompts/07_…` · `ground_truth/07_…` |
+| 08 | `documents/08_obscured_invoice_missing_po.png` | Masked identifier, blank PO, no payment status | `prompts/08_…` · `ground_truth/08_…` |
+| 09 | `documents/09_electricity_utility_bill.pdf` | Dense utility bill: meter, tariffs, 12-month history | `prompts/09_…` · `ground_truth/09_…` |
+| 10 | `documents/10_hospital_itemized_statement.pdf` | 28 itemized charges, insurer approval, deposits | `prompts/10_…` · `ground_truth/10_…` |
+| 11 | `documents/11_telecom_usage_bill.pdf` | Four services, 16 chargeable events, GST | `prompts/11_…` · `ground_truth/11_…` |
+
+- 🖼️ The PDFs also ship as individual page renders under `page_images/` (`<name>_page_N.png`) for environments that only accept image input — keep page order.
+- ❓ Follow-up Q&A demos: `FOLLOWUP_PROMPTS.md` (questions) and `Followup_Prompts_and_Answers.json` (answers — read questions to the model only).
+- 🗝️ Ground truths are **authored source data, not Patram responses** — compare actual Playground output against them; never upload them to the model or present them as model results. See the pack's `START_HERE.md`.
+- 📋 `reference/` holds the original pack's expected JSONs (`expected_invoice_*.json`) and `visitor_chart.csv` for the Section 7 comparison step and the optional phone-photo/blurred/chart demos.
+
 ## ⚠️ Fixture provenance (important)
+
 
 > 🗝️ The files in `responses/` — and the tests in `test_live_responses.py` — use **synthetic answer-key fixtures** built from the fictional invoice images and the expected source data in the original bundle's `reference/` folder.
 >
@@ -192,9 +224,27 @@ patram-invoice-reader/
 ├── test_client.py             # ✅ unit tests (schema, parser, checks, CLI)
 ├── test_live_responses.py     # 🧪 regression tests on responses/ (synthetic fixtures)
 ├── test_app.py                # 🎭 Streamlit AppTest interaction/smoke tests
+├── test_pack.py               # 📦 advanced-pack + reference integrity tests
 ├── assets/                    # 🖼️ six fictional source images
-└── responses/                 # 🗝️ three synthetic answer-key fixtures
+├── responses/                 # 🗝️ three synthetic answer-key fixtures
+├── reference/                 # 📋 original pack expected JSONs + chart CSV
+├── docs/                      # 📄 recording script, implementation spec, 8 Mermaid workflows
+└── Patram_Advanced_Challenge_Pack/  # 📦 11 advanced Playground-demo documents
+    ├── documents/  prompts/  ground_truth/  page_images/
+    ├── START_HERE.md  FOLLOWUP_PROMPTS.md  Followup_Prompts_and_Answers.json
 ```
+
+## 🎬 Recording instructions
+
+The full, approved script is in [`docs/Patram_1.5_Advanced_Revised_Recording_Script.md`](docs/Patram_1.5_Advanced_Revised_Recording_Script.md) (edition 28 Dec 2026; the Google Doc remains canonical). Condensed flow:
+
+1. **Sections 4–6 — Playground demos (advanced pack).** In fresh Chat sessions, attach one document from `Patram_Advanced_Challenge_Pack/documents/` at a time and use the matching prompt from `prompts/` (short prompts are printed in the script). Compare actual responses with `ground_truth/` — never upload answer keys to the model. If PDF upload is unavailable, use the `page_images/` page renders in order and say so on camera.
+2. **Before Section 7 — capture real JSON.** Run the simple-invoice prompt from this README in three fresh Playground chats against `assets/invoice_clean.png`, `invoice_blank_po.png`, `invoice_bad_total.png`; save the unmodified JSON objects as `responses/invoice_*.json` and compare with `reference/expected_*.json`. If real captures are unavailable, keep the bundled synthetic fixtures and **say on camera that the local demonstration uses synthetic fixtures** — never present them as live model output.
+3. **Section 7 — validation.** `uv sync`, run the unittest suite, then the three `validate_response.py` commands: clean → `CHECKS_PASSED`, blank PO → `NEEDS_REVIEW` (missing PO), bad total → `NEEDS_REVIEW` (printed ₹2,990 vs calculated ₹2,950, difference ₹40).
+4. **Section 8 — Streamlit.** `uv run streamlit run app.py`, select the `Paste Playground JSON` mode, and repeat the three image+JSON pairs: upload the PNG on the left, paste/load the JSON on the right, click **Validate invoice**, show the status, flags, and download a draft for each case. Finish with one malformed-JSON paste (red `INVALID_JSON_OR_SCHEMA`, no download).
+5. **Wrap-up.** The checks are structural and arithmetic only — passing is not accounting approval, and the advanced JSON belongs to richer schemas outside this minimal validator.
+
+Pre-flight checklist: `uv sync --locked` → full unittest suite → three CLI cases → boot Streamlit and verify preview, validation, invalid-JSON handling, and the draft download.
 
 ## 🚧 Scope and limitations
 
@@ -202,6 +252,7 @@ patram-invoice-reader/
 - 🖼️ Uploads are previews; an image preview does not prove data extraction.
 - 📊 The blurred-number and phone-photo images are supplementary Playground demos — their optional JSON can be pasted through the same validator; there is no separate chart reader.
 - 📦 Python 3.13 · Pydantic v2 · uv. No pandas, LangChain, OpenAI SDK, Docker, or cloud deployment.
+- 🧾 Advanced-pack documents use richer, document-specific schemas for Playground demos only — extending the validator for discounts, tax-inclusive lines, freight or round-off would be a separate, explicit exercise.
 
 ---
 

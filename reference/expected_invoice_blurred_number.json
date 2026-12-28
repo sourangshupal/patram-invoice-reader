@@ -1,0 +1,28 @@
+{
+  "invoice_number": null,
+  "invoice_date": "2026-12-15",
+  "seller": "Demo Supplies Studio",
+  "purchase_order_number": "PO-DEMO-019",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Notebook set",
+      "quantity": 2,
+      "unit_price": 800,
+      "line_total": 1600
+    },
+    {
+      "description": "Desk organizer",
+      "quantity": 1,
+      "unit_price": 900,
+      "line_total": 900
+    }
+  ],
+  "subtotal": 2500,
+  "tax": 450,
+  "grand_total": 2950,
+  "payment_status": "PAID",
+  "missing_or_unreadable": [
+    "invoice_number"
+  ]
+}

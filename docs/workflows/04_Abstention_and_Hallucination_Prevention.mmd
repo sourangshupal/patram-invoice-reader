@@ -1,0 +1,19 @@
+flowchart LR
+    A["Document and question"] --> B["Patram 1.5"]
+    B --> C{"Sufficient evidence?"}
+    C -->|Yes| D["Answer from the page"]
+    C -->|Missing| E["Return null or unknown"]
+    C -->|Unreadable| F["Report uncertainty"]
+    E --> G["Human review"]
+    F --> G
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef model fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef choice fill:#FFF1D6,stroke:#C47B16,color:#172033
+    classDef output fill:#DCFCE7,stroke:#16A34A,color:#172033
+    classDef review fill:#FEE2E2,stroke:#DC2626,color:#172033
+    class A input
+    class B model
+    class C choice
+    class D output
+    class E,F,G review

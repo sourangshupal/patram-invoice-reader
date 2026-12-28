@@ -1,0 +1,18 @@
+flowchart LR
+    A["Invoice image or PDF"] --> B["Document image"]
+    B --> C["Patram 1.5"]
+    C --> D["Raw JSON"]
+    D -->|Paste or API response| E["Streamlit app"]
+    B --> E
+    E --> F["Python validator"]
+    F --> G["Review invoice and flags"]
+    G --> H["Export draft JSON"]
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef model fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef choice fill:#FFF1D6,stroke:#C47B16,color:#172033
+    classDef output fill:#DCFCE7,stroke:#16A34A,color:#172033
+    class A,B input
+    class C,E,F model
+    class D,H output
+    class G choice

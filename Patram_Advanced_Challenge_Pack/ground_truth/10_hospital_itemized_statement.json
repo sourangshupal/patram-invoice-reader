@@ -1,0 +1,351 @@
+{
+  "document_type": "FINAL BILL",
+  "provider": "Cedar Grove Medical Centre",
+  "bill_number": "CGMC-DEMO-261204",
+  "page_count": 2,
+  "patient": {
+    "patient_name": "Demo Patient H-17",
+    "patient_id": "PT-DEMO-H17",
+    "admission_id": "IP-DEMO-4081",
+    "admission_date": "2026-11-28",
+    "discharge_date": "2026-12-04",
+    "ward": "General Ward B",
+    "bed": "B-014",
+    "payer": "Example Health Cover",
+    "policy_number": "POL-DEMO-****-71",
+    "authorization_number": "AUTH-DEMO-629",
+    "contact_masked": "97******11",
+    "tax_id": null
+  },
+  "line_items": [
+    {
+      "row": 1,
+      "department": "Room & nursing",
+      "description": "General ward bed",
+      "quantity": 6,
+      "unit_price": 2200,
+      "discount": 0,
+      "net_amount": 13200
+    },
+    {
+      "row": 2,
+      "department": "Room & nursing",
+      "description": "Nursing care per day",
+      "quantity": 6,
+      "unit_price": 850,
+      "discount": 0,
+      "net_amount": 5100
+    },
+    {
+      "row": 3,
+      "department": "Room & nursing",
+      "description": "Patient meals",
+      "quantity": 6,
+      "unit_price": 460,
+      "discount": 0,
+      "net_amount": 2760
+    },
+    {
+      "row": 4,
+      "department": "Medical services",
+      "description": "Initial consultation",
+      "quantity": 1,
+      "unit_price": 1250,
+      "discount": 0,
+      "net_amount": 1250
+    },
+    {
+      "row": 5,
+      "department": "Medical services",
+      "description": "Daily physician review",
+      "quantity": 6,
+      "unit_price": 950,
+      "discount": 100,
+      "net_amount": 5600
+    },
+    {
+      "row": 6,
+      "department": "Medical services",
+      "description": "Specialist consultation",
+      "quantity": 2,
+      "unit_price": 1450,
+      "discount": 0,
+      "net_amount": 2900
+    },
+    {
+      "row": 7,
+      "department": "Diagnostics",
+      "description": "Complete blood count",
+      "quantity": 3,
+      "unit_price": 480,
+      "discount": 0,
+      "net_amount": 1440
+    },
+    {
+      "row": 8,
+      "department": "Diagnostics",
+      "description": "Renal function panel",
+      "quantity": 2,
+      "unit_price": 1050,
+      "discount": 0,
+      "net_amount": 2100
+    },
+    {
+      "row": 9,
+      "department": "Diagnostics",
+      "description": "Liver function panel",
+      "quantity": 2,
+      "unit_price": 1150,
+      "discount": 0,
+      "net_amount": 2300
+    },
+    {
+      "row": 10,
+      "department": "Diagnostics",
+      "description": "Electrolyte panel",
+      "quantity": 3,
+      "unit_price": 620,
+      "discount": 0,
+      "net_amount": 1860
+    },
+    {
+      "row": 11,
+      "department": "Diagnostics",
+      "description": "Blood glucose test",
+      "quantity": 8,
+      "unit_price": 130,
+      "discount": 0,
+      "net_amount": 1040
+    },
+    {
+      "row": 12,
+      "department": "Diagnostics",
+      "description": "ECG",
+      "quantity": 2,
+      "unit_price": 540,
+      "discount": 100,
+      "net_amount": 980
+    },
+    {
+      "row": 13,
+      "department": "Diagnostics",
+      "description": "Chest X-ray",
+      "quantity": 1,
+      "unit_price": 780,
+      "discount": 0,
+      "net_amount": 780
+    },
+    {
+      "row": 14,
+      "department": "Diagnostics",
+      "description": "Ultrasound study",
+      "quantity": 1,
+      "unit_price": 2400,
+      "discount": 0,
+      "net_amount": 2400
+    },
+    {
+      "row": 15,
+      "department": "Procedures",
+      "description": "IV administration service",
+      "quantity": 6,
+      "unit_price": 420,
+      "discount": 0,
+      "net_amount": 2520
+    },
+    {
+      "row": 16,
+      "department": "Procedures",
+      "description": "Dressing service",
+      "quantity": 5,
+      "unit_price": 380,
+      "discount": 0,
+      "net_amount": 1900
+    },
+    {
+      "row": 17,
+      "department": "Procedures",
+      "description": "Monitoring service",
+      "quantity": 3,
+      "unit_price": 1100,
+      "discount": 100,
+      "net_amount": 3200
+    },
+    {
+      "row": 18,
+      "department": "Pharmacy",
+      "description": "Saline infusion 500 ml",
+      "quantity": 8,
+      "unit_price": 115,
+      "discount": 0,
+      "net_amount": 920
+    },
+    {
+      "row": 19,
+      "department": "Pharmacy",
+      "description": "Syringes sterile pack",
+      "quantity": 10,
+      "unit_price": 45,
+      "discount": 0,
+      "net_amount": 450
+    },
+    {
+      "row": 20,
+      "department": "Pharmacy",
+      "description": "IV cannula",
+      "quantity": 4,
+      "unit_price": 190,
+      "discount": 0,
+      "net_amount": 760
+    },
+    {
+      "row": 21,
+      "department": "Pharmacy",
+      "description": "Medical tape rolls",
+      "quantity": 3,
+      "unit_price": 125,
+      "discount": 0,
+      "net_amount": 375
+    },
+    {
+      "row": 22,
+      "department": "Pharmacy",
+      "description": "Disposable gloves box",
+      "quantity": 2,
+      "unit_price": 340,
+      "discount": 0,
+      "net_amount": 680
+    },
+    {
+      "row": 23,
+      "department": "Pharmacy",
+      "description": "Gauze dressing pack",
+      "quantity": 5,
+      "unit_price": 95,
+      "discount": 0,
+      "net_amount": 475
+    },
+    {
+      "row": 24,
+      "department": "Pharmacy",
+      "description": "Antiseptic solution",
+      "quantity": 2,
+      "unit_price": 150,
+      "discount": 0,
+      "net_amount": 300
+    },
+    {
+      "row": 25,
+      "department": "Administration",
+      "description": "Registration charge",
+      "quantity": 1,
+      "unit_price": 350,
+      "discount": 0,
+      "net_amount": 350
+    },
+    {
+      "row": 26,
+      "department": "Administration",
+      "description": "Discharge documentation",
+      "quantity": 1,
+      "unit_price": 280,
+      "discount": 0,
+      "net_amount": 280
+    },
+    {
+      "row": 27,
+      "department": "Administration",
+      "description": "Medical records copy",
+      "quantity": 1,
+      "unit_price": 150,
+      "discount": 0,
+      "net_amount": 150
+    },
+    {
+      "row": 28,
+      "department": "Administration",
+      "description": "Equipment usage",
+      "quantity": 2,
+      "unit_price": 650,
+      "discount": 0,
+      "net_amount": 1300
+    }
+  ],
+  "department_totals": [
+    {
+      "department": "Room & nursing",
+      "net_amount": 21060
+    },
+    {
+      "department": "Medical services",
+      "net_amount": 9750
+    },
+    {
+      "department": "Diagnostics",
+      "net_amount": 12900
+    },
+    {
+      "department": "Procedures",
+      "net_amount": 7620
+    },
+    {
+      "department": "Pharmacy",
+      "net_amount": 3960
+    },
+    {
+      "department": "Administration",
+      "net_amount": 2080
+    }
+  ],
+  "insurance_allocation": [
+    {
+      "category": "Room and nursing",
+      "approved_amount": 15000
+    },
+    {
+      "category": "Medical services",
+      "approved_amount": 6000
+    },
+    {
+      "category": "Diagnostics",
+      "approved_amount": 8000
+    },
+    {
+      "category": "Procedures and pharmacy",
+      "approved_amount": 3500
+    }
+  ],
+  "totals": {
+    "currency": "INR",
+    "gross_charges": 57670,
+    "discount": 300,
+    "net_charges": 57370,
+    "insurance_approved": 32500,
+    "deposit_received": 12000,
+    "patient_adjustment": -750,
+    "balance_due": 12120
+  },
+  "payment_ledger": [
+    {
+      "date": "2026-11-28",
+      "reference": "DEP-DEMO-608",
+      "type": "Deposit received",
+      "amount": 12000
+    },
+    {
+      "date": "2026-12-03",
+      "reference": "AUTH-DEMO-629",
+      "type": "Insurance approved",
+      "amount": 32500
+    },
+    {
+      "date": "2026-12-04",
+      "reference": "ADJ-DEMO-091",
+      "type": "Patient adjustment",
+      "amount": -750
+    }
+  ],
+  "missing_or_unreadable": [
+    "patient.tax_id"
+  ]
+}

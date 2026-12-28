@@ -1,0 +1,20 @@
+flowchart LR
+    A["Document image"]
+    A --> B["OCR only"]
+    B --> C["Raw text"]
+    A --> D["OCR engine"]
+    D --> E["Text and layout"]
+    E --> F["Text LLM"]
+    F --> G["Structured JSON"]
+    A --> H["Patram VLM"]
+    P["User prompt"] --> H
+    H --> I["Structured JSON"]
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef ocr fill:#FFF1D6,stroke:#C47B16,color:#172033
+    classDef model fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef output fill:#DCFCE7,stroke:#16A34A,color:#172033
+    class A,P input
+    class B,C,D,E ocr
+    class F,H model
+    class G,I output

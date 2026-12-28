@@ -1,0 +1,341 @@
+{
+  "page_count": 3,
+  "documents": [
+    {
+      "document_type": "PURCHASE ORDER",
+      "pages": [
+        1
+      ],
+      "document_number": "PO-26-090",
+      "document_date": "2026-12-18",
+      "purchase_order_number": "PO-26-090",
+      "seller": "Oakfield Service Parts",
+      "buyer": "Cedar Ridge Systems",
+      "line_items": [
+        {
+          "row": 1,
+          "description": "Stainless hex bolts M12",
+          "quantity": 120,
+          "unit": "NOS",
+          "unit_price": 14.5
+        },
+        {
+          "row": 2,
+          "description": "Hex nuts M12",
+          "quantity": 120,
+          "unit": "NOS",
+          "unit_price": 6.75
+        },
+        {
+          "row": 3,
+          "description": "Spring washer M12",
+          "quantity": 240,
+          "unit": "NOS",
+          "unit_price": 2.8
+        },
+        {
+          "row": 4,
+          "description": "PVC cable conduit 25 mm",
+          "quantity": 40,
+          "unit": "M",
+          "unit_price": 125.5
+        },
+        {
+          "row": 5,
+          "description": "Industrial gloves - pair",
+          "quantity": 16,
+          "unit": "PAIR",
+          "unit_price": 185.75
+        },
+        {
+          "row": 6,
+          "description": "LED panel 24 W",
+          "quantity": 8,
+          "unit": "NOS",
+          "unit_price": 790
+        },
+        {
+          "row": 7,
+          "description": "Copper earth strip 25 mm",
+          "quantity": 12,
+          "unit": "M",
+          "unit_price": 465.5
+        },
+        {
+          "row": 8,
+          "description": "Safety floor marking tape",
+          "quantity": 10,
+          "unit": "ROLL",
+          "unit_price": 215
+        },
+        {
+          "row": 9,
+          "description": "Packing carton large",
+          "quantity": 25,
+          "unit": "NOS",
+          "unit_price": 48
+        },
+        {
+          "row": 10,
+          "description": "Cotton cleaning cloth",
+          "quantity": 15,
+          "unit": "PKT",
+          "unit_price": 96
+        }
+      ],
+      "order_value_before_gst": 27910
+    },
+    {
+      "document_type": "TAX INVOICE",
+      "pages": [
+        2
+      ],
+      "data": {
+        "metadata": {
+          "dispatch_reference": "DSP-23-A",
+          "delivery_terms": "Site delivery",
+          "payment_terms": "30 days from invoice",
+          "ship_to": "Demo receiving bay 04",
+          "cost_centre": "CC-MNT-23",
+          "transport_mode": "Road freight"
+        },
+        "document_type": "TAX INVOICE",
+        "invoice_number": "OS-26-0347",
+        "invoice_date": "2026-12-23",
+        "seller": "Oakfield Service Parts",
+        "buyer": "Cedar Ridge Systems",
+        "purchase_order_number": "PO-26-090",
+        "currency": "INR",
+        "tax_mode": "CGST+SGST",
+        "line_items": [
+          {
+            "row": 1,
+            "description": "Stainless hex bolts M12",
+            "hsn_sac": "7318",
+            "quantity": 120,
+            "unit": "NOS",
+            "unit_price": 14.5,
+            "discount": 0,
+            "taxable_amount": 1740,
+            "gst_rate": 18,
+            "line_total": 2053.2
+          },
+          {
+            "row": 2,
+            "description": "Hex nuts M12",
+            "hsn_sac": "7318",
+            "quantity": 120,
+            "unit": "NOS",
+            "unit_price": 6.75,
+            "discount": 0,
+            "taxable_amount": 810,
+            "gst_rate": 18,
+            "line_total": 955.8
+          },
+          {
+            "row": 3,
+            "description": "Spring washer M12",
+            "hsn_sac": "7318",
+            "quantity": 240,
+            "unit": "NOS",
+            "unit_price": 2.8,
+            "discount": 0,
+            "taxable_amount": 672,
+            "gst_rate": 18,
+            "line_total": 792.96
+          },
+          {
+            "row": 4,
+            "description": "PVC cable conduit 25 mm",
+            "hsn_sac": "3917",
+            "quantity": 40,
+            "unit": "M",
+            "unit_price": 125.5,
+            "discount": 0,
+            "taxable_amount": 5020,
+            "gst_rate": 18,
+            "line_total": 5923.6
+          },
+          {
+            "row": 5,
+            "description": "Industrial gloves - pair",
+            "hsn_sac": "4015",
+            "quantity": 16,
+            "unit": "PAIR",
+            "unit_price": 185.75,
+            "discount": 0,
+            "taxable_amount": 2972,
+            "gst_rate": 12,
+            "line_total": 3328.64
+          },
+          {
+            "row": 6,
+            "description": "LED panel 24 W",
+            "hsn_sac": "9405",
+            "quantity": 8,
+            "unit": "NOS",
+            "unit_price": 790,
+            "discount": 0,
+            "taxable_amount": 6320,
+            "gst_rate": 12,
+            "line_total": 7078.4
+          },
+          {
+            "row": 7,
+            "description": "Copper earth strip 25 mm",
+            "hsn_sac": "7409",
+            "quantity": 12,
+            "unit": "M",
+            "unit_price": 465.5,
+            "discount": 0,
+            "taxable_amount": 5586,
+            "gst_rate": 18,
+            "line_total": 6591.48
+          },
+          {
+            "row": 8,
+            "description": "Safety floor marking tape",
+            "hsn_sac": "3919",
+            "quantity": 10,
+            "unit": "ROLL",
+            "unit_price": 215,
+            "discount": 0,
+            "taxable_amount": 2150,
+            "gst_rate": 18,
+            "line_total": 2537
+          },
+          {
+            "row": 9,
+            "description": "Packing carton large",
+            "hsn_sac": "4819",
+            "quantity": 25,
+            "unit": "NOS",
+            "unit_price": 48,
+            "discount": 0,
+            "taxable_amount": 1200,
+            "gst_rate": 12,
+            "line_total": 1344
+          },
+          {
+            "row": 10,
+            "description": "Cotton cleaning cloth",
+            "hsn_sac": "6307",
+            "quantity": 15,
+            "unit": "PKT",
+            "unit_price": 96,
+            "discount": 0,
+            "taxable_amount": 1440,
+            "gst_rate": 5,
+            "line_total": 1512
+          }
+        ],
+        "tax_summary": [
+          {
+            "gst_rate": 5,
+            "taxable_amount": 1440,
+            "tax_amount": 72
+          },
+          {
+            "gst_rate": 12,
+            "taxable_amount": 10492,
+            "tax_amount": 1259.04
+          },
+          {
+            "gst_rate": 18,
+            "taxable_amount": 15978,
+            "tax_amount": 2876.04
+          }
+        ],
+        "totals": {
+          "gross_before_discount": 27910,
+          "discount": 0,
+          "taxable_subtotal": 27910,
+          "tax": 4207.08,
+          "freight_after_tax": 0,
+          "round_off": 0,
+          "grand_total": 32117.08
+        },
+        "payment_status": null,
+        "payment_method": null,
+        "missing_or_unreadable": [
+          "payment_status",
+          "payment_method"
+        ]
+      }
+    },
+    {
+      "document_type": "DELIVERY NOTE",
+      "pages": [
+        3
+      ],
+      "document_number": "DN-26-090",
+      "document_date": "2026-12-23",
+      "purchase_order_number": "PO-26-090",
+      "seller": "Oakfield Service Parts",
+      "buyer": "Cedar Ridge Systems",
+      "line_items": [
+        {
+          "row": 1,
+          "description": "Stainless hex bolts M12",
+          "quantity": 120,
+          "unit": "NOS"
+        },
+        {
+          "row": 2,
+          "description": "Hex nuts M12",
+          "quantity": 120,
+          "unit": "NOS"
+        },
+        {
+          "row": 3,
+          "description": "Spring washer M12",
+          "quantity": 240,
+          "unit": "NOS"
+        },
+        {
+          "row": 4,
+          "description": "PVC cable conduit 25 mm",
+          "quantity": 40,
+          "unit": "M"
+        },
+        {
+          "row": 5,
+          "description": "Industrial gloves - pair",
+          "quantity": 16,
+          "unit": "PAIR"
+        },
+        {
+          "row": 6,
+          "description": "LED panel 24 W",
+          "quantity": 8,
+          "unit": "NOS"
+        },
+        {
+          "row": 7,
+          "description": "Copper earth strip 25 mm",
+          "quantity": 12,
+          "unit": "M"
+        },
+        {
+          "row": 8,
+          "description": "Safety floor marking tape",
+          "quantity": 10,
+          "unit": "ROLL"
+        },
+        {
+          "row": 9,
+          "description": "Packing carton large",
+          "quantity": 25,
+          "unit": "NOS"
+        },
+        {
+          "row": 10,
+          "description": "Cotton cleaning cloth",
+          "quantity": 15,
+          "unit": "PKT"
+        }
+      ],
+      "delivery_status": "RECEIVED COMPLETE"
+    }
+  ]
+}

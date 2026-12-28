@@ -1,0 +1,16 @@
+flowchart LR
+    A["PDFs and scanned pages"] --> B["Page images"]
+    B --> C["Patram 1.5"]
+    C --> D["Text and table representations"]
+    A --> E["Source page metadata"]
+    D --> F["Chunking and metadata"]
+    E --> F
+    F --> G["Embedding model"]
+    G --> H["Vector database"]
+
+    classDef input fill:#E2E8F0,stroke:#64748B,color:#172033
+    classDef logic fill:#DBEAFE,stroke:#2563EB,color:#172033
+    classDef output fill:#DCFCE7,stroke:#16A34A,color:#172033
+    class A,B,E input
+    class C,F,G logic
+    class D,H output

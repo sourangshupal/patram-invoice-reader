@@ -32,10 +32,20 @@ DISCLAIMER = (
 st.set_page_config(page_title="Patram 1.5 — Invoice Reader", layout="wide")
 
 st.title("Patram 1.5 — Invoice Reader")
+
+st.selectbox(
+    "Mode",
+    options=["Paste Playground JSON"],
+    key="mode",
+    help=(
+        "Manual Playground JSON — No API Key Required. Paste the JSON you "
+        "copied from the Patram Playground; this app makes no model calls."
+    ),
+)
 st.caption(
-    "Mode: Paste Playground JSON — paste the JSON you copied from the Patram "
-    "Playground and validate it against the schema and arithmetic checks. "
-    "No model calls are made by this app."
+    "Manual Playground JSON — No API Key Required. Paste the JSON you copied "
+    "from the Patram Playground and validate it against the schema and "
+    "arithmetic checks. No model calls are made by this app."
 )
 
 with st.expander("Extraction prompt used in the Patram Playground"):

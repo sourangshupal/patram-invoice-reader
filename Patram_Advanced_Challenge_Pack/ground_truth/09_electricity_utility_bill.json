@@ -1,0 +1,375 @@
+{
+  "document_type": "ENERGY BILL",
+  "provider": "Eastern Ridge Power Distribution",
+  "bill_number": "ERPD/B-26/071935",
+  "page_count": 2,
+  "customer": {
+    "consumer_number": "ER-DEMO-071935",
+    "consumer_name": "Demo Riverbend Training Centre",
+    "service_address": "Plot D-41, Example Industrial Area",
+    "city": "Demo Nagar",
+    "postal_code": "000000",
+    "email_masked": "accounts.****@example.invalid",
+    "mobile_masked": "98******37",
+    "consumer_gstin": null,
+    "pan": null
+  },
+  "supply": {
+    "circle": "Demo East 210",
+    "division": "Industrial 14",
+    "subdivision": "Zone 03",
+    "meter_number": "ER-MTR-083419",
+    "tariff": "LT-COM-30",
+    "connected_load_kw": 38.5,
+    "sanctioned_load_kw": 40,
+    "contract_demand_kva": 45,
+    "minimum_billing_demand_kva": 18,
+    "feeder_voltage_kv": 11,
+    "urban_rural": "U",
+    "seasonal": "N",
+    "express_feeder": "N",
+    "meter_multiplier": 2,
+    "connection_date": "2018-05-12",
+    "security_deposit": 62450,
+    "additional_deposit_demanded": 0,
+    "security_deposit_arrears": 0
+  },
+  "billing": {
+    "bill_month": "2026-11",
+    "bill_date": "2026-12-03",
+    "due_date": "2026-12-23",
+    "early_payment_date": "2026-12-12",
+    "last_receipt_number": "RC-DEMO-1027",
+    "last_receipt_date": "2026-11-16",
+    "last_payment": 38850
+  },
+  "amounts": {
+    "currency": "INR",
+    "current_charges": 50634.98,
+    "previous_balance": 1840,
+    "payment_adjustment": -1500,
+    "amount_due": 50974.98,
+    "early_payment_amount": 50794.98,
+    "late_payment_amount": 51234.98
+  },
+  "meter_readings": [
+    {
+      "register": "Normal kWh",
+      "previous": 18620,
+      "current": 19240,
+      "multiplier": 2,
+      "units": 1240
+    },
+    {
+      "register": "Off-peak kWh",
+      "previous": 9860,
+      "current": 10270,
+      "multiplier": 2,
+      "units": 820
+    },
+    {
+      "register": "Peak kWh",
+      "previous": 14425,
+      "current": 14950,
+      "multiplier": 2,
+      "units": 1050
+    },
+    {
+      "register": "Maximum demand kVA",
+      "previous": null,
+      "current": 37.6,
+      "multiplier": 1,
+      "units": 37.6
+    }
+  ],
+  "charges": [
+    {
+      "component": "Energy - normal",
+      "quantity": 1240,
+      "unit": "kWh",
+      "rate": 9.25,
+      "amount": 11470
+    },
+    {
+      "component": "Energy - off-peak",
+      "quantity": 820,
+      "unit": "kWh",
+      "rate": 8.4,
+      "amount": 6888
+    },
+    {
+      "component": "Energy - peak",
+      "quantity": 1050,
+      "unit": "kWh",
+      "rate": 11.7,
+      "amount": 12285
+    },
+    {
+      "component": "Demand charge",
+      "quantity": 38,
+      "unit": "kVA",
+      "rate": 385,
+      "amount": 14630
+    },
+    {
+      "component": "Fuel adjustment",
+      "quantity": 3110,
+      "unit": "kWh",
+      "rate": 0.65,
+      "amount": 2021.5
+    },
+    {
+      "component": "Meter rental",
+      "quantity": 1,
+      "unit": "month",
+      "rate": 240,
+      "amount": 240
+    },
+    {
+      "component": "Power factor rebate",
+      "quantity": 1,
+      "unit": "credit",
+      "rate": -420,
+      "amount": -420
+    },
+    {
+      "component": "Electricity duty",
+      "quantity": 1,
+      "unit": "charge",
+      "rate": 3395.48,
+      "amount": 3395.48
+    },
+    {
+      "component": "Service charge",
+      "quantity": 1,
+      "unit": "month",
+      "rate": 125,
+      "amount": 125
+    }
+  ],
+  "billing_history": [
+    {
+      "month": "2026-10",
+      "consumption_kwh": 2810,
+      "billed_demand_kva": 38,
+      "bill_amount": 38850
+    },
+    {
+      "month": "2026-09",
+      "consumption_kwh": 3276,
+      "billed_demand_kva": 39,
+      "bill_amount": 43863.4
+    },
+    {
+      "month": "2026-08",
+      "consumption_kwh": 2982,
+      "billed_demand_kva": 36,
+      "bill_amount": 40106.25
+    },
+    {
+      "month": "2026-07",
+      "consumption_kwh": 3154,
+      "billed_demand_kva": 38,
+      "bill_amount": 42440.8
+    },
+    {
+      "month": "2026-06",
+      "consumption_kwh": 3566,
+      "billed_demand_kva": 40,
+      "bill_amount": 47308.15
+    },
+    {
+      "month": "2026-05",
+      "consumption_kwh": 4050,
+      "billed_demand_kva": 42,
+      "bill_amount": 52126.7
+    },
+    {
+      "month": "2026-04",
+      "consumption_kwh": 3820,
+      "billed_demand_kva": 40,
+      "bill_amount": 48340.45
+    },
+    {
+      "month": "2026-03",
+      "consumption_kwh": 3386,
+      "billed_demand_kva": 37,
+      "bill_amount": 43821.35
+    },
+    {
+      "month": "2026-02",
+      "consumption_kwh": 2695,
+      "billed_demand_kva": 35,
+      "bill_amount": 36980
+    },
+    {
+      "month": "2026-01",
+      "consumption_kwh": 2824,
+      "billed_demand_kva": 36,
+      "bill_amount": 38280.6
+    },
+    {
+      "month": "2025-12",
+      "consumption_kwh": 2568,
+      "billed_demand_kva": 35,
+      "bill_amount": 34872.1
+    },
+    {
+      "month": "2025-11",
+      "consumption_kwh": 2910,
+      "billed_demand_kva": 37,
+      "bill_amount": 39255.55
+    }
+  ],
+  "daily_consumption": [
+    {
+      "date": "2026-11-01",
+      "consumption_kwh": 98
+    },
+    {
+      "date": "2026-11-02",
+      "consumption_kwh": 104
+    },
+    {
+      "date": "2026-11-03",
+      "consumption_kwh": 112
+    },
+    {
+      "date": "2026-11-04",
+      "consumption_kwh": 91
+    },
+    {
+      "date": "2026-11-05",
+      "consumption_kwh": 105
+    },
+    {
+      "date": "2026-11-06",
+      "consumption_kwh": 108
+    },
+    {
+      "date": "2026-11-07",
+      "consumption_kwh": 99
+    },
+    {
+      "date": "2026-11-08",
+      "consumption_kwh": 111
+    },
+    {
+      "date": "2026-11-09",
+      "consumption_kwh": 103
+    },
+    {
+      "date": "2026-11-10",
+      "consumption_kwh": 89
+    },
+    {
+      "date": "2026-11-11",
+      "consumption_kwh": 120
+    },
+    {
+      "date": "2026-11-12",
+      "consumption_kwh": 106
+    },
+    {
+      "date": "2026-11-13",
+      "consumption_kwh": 95
+    },
+    {
+      "date": "2026-11-14",
+      "consumption_kwh": 100
+    },
+    {
+      "date": "2026-11-15",
+      "consumption_kwh": 109
+    },
+    {
+      "date": "2026-11-16",
+      "consumption_kwh": 116
+    },
+    {
+      "date": "2026-11-17",
+      "consumption_kwh": 94
+    },
+    {
+      "date": "2026-11-18",
+      "consumption_kwh": 102
+    },
+    {
+      "date": "2026-11-19",
+      "consumption_kwh": 111
+    },
+    {
+      "date": "2026-11-20",
+      "consumption_kwh": 107
+    },
+    {
+      "date": "2026-11-21",
+      "consumption_kwh": 96
+    },
+    {
+      "date": "2026-11-22",
+      "consumption_kwh": 110
+    },
+    {
+      "date": "2026-11-23",
+      "consumption_kwh": 103
+    },
+    {
+      "date": "2026-11-24",
+      "consumption_kwh": 106
+    },
+    {
+      "date": "2026-11-25",
+      "consumption_kwh": 92
+    },
+    {
+      "date": "2026-11-26",
+      "consumption_kwh": 118
+    },
+    {
+      "date": "2026-11-27",
+      "consumption_kwh": 105
+    },
+    {
+      "date": "2026-11-28",
+      "consumption_kwh": 90
+    },
+    {
+      "date": "2026-11-29",
+      "consumption_kwh": 109
+    },
+    {
+      "date": "2026-11-30",
+      "consumption_kwh": 101
+    }
+  ],
+  "recent_receipts": [
+    {
+      "receipt_date": "2026-11-16",
+      "receipt_number": "RC-DEMO-1027",
+      "amount": 38850
+    },
+    {
+      "receipt_date": "2026-10-17",
+      "receipt_number": "RC-DEMO-0994",
+      "amount": 43863.4
+    },
+    {
+      "receipt_date": "2026-09-18",
+      "receipt_number": "RC-DEMO-0918",
+      "amount": 40106.25
+    },
+    {
+      "receipt_date": "2026-08-16",
+      "receipt_number": "RC-DEMO-0861",
+      "amount": 42440.8
+    }
+  ],
+  "total_consumption_kwh": 3110,
+  "qr_purpose": "Not a payment QR",
+  "missing_or_unreadable": [
+    "customer.consumer_gstin",
+    "customer.pan",
+    "meter_readings[3].previous"
+  ]
+}
