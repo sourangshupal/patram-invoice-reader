@@ -6,3 +6,6 @@ __pycache__/
 .DS_Store
 # Redundant duplicate of the extracted Patram_Advanced_Challenge_Pack/page_images/ PNGs
 Patram_Advanced_Challenge_Pack/page_images.zip
+
+# Internal-only: advanced recording script (DOCX) stays local, not in the public repo
+docs/*.docx

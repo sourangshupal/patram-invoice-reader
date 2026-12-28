@@ -16,11 +16,13 @@ The existing project was updated in place to match the handoff ZIP and the updat
 
 ## 2. Files
 
-**Created:** `fixtures/` (4 JSON + README) · `responses/README.md` · `workflows/` (moved) · `docs/Patram_Advanced_Invoice_Reader_Implementation_Spec.md` · `docs/Patram_1.5_Advanced_Revised_Recording_Script.docx` · `START_HERE.md` · `Rehearsal_Guide.txt` · `MANIFEST.sha256` · `test_pack.py` (new module) · `VERIFICATION_REPORT.md`
+**Created:** `fixtures/` (4 JSON + README) · `responses/README.md` · `workflows/` (moved) · `docs/Patram_Advanced_Invoice_Reader_Implementation_Spec.md` · `docs/Patram_1.5_Advanced_Revised_Recording_Script.docx` (see note below) · `START_HERE.md` · `Rehearsal_Guide.txt` · `MANIFEST.sha256` · `test_pack.py` (new module) · `VERIFICATION_REPORT.md`
 
 **Modified:** `app.py` (fixture path, provenance, stale-clear on upload change) · `test_client.py` (paths, advanced boundary tests) · `test_live_responses.py` (paths, canonical fixture) · `test_app.py` (paths, provenance + upload-swap tests) · `README.md` (rewritten per spec §14) · `.gitignore` (pack zip entry, from previous commit)
 
 **Removed:** `responses/invoice_{clean,blank_po,bad_total}.json` (moved to `fixtures/`, provenance separation) · `docs/Patram_Invoice_Reader_Implementation_Spec.md` and `docs/Patram_1.5_Advanced_Revised_Recording_Script.md` (superseded by the updated spec and the official DOCX). No user-created files or genuine model responses existed or were harmed.
+
+**Repo hygiene follow-up (same day):** `docs/Patram_1.5_Advanced_Revised_Recording_Script.docx` was removed from version control and added to `.gitignore` — it stays in the local working copy but is not pushed, because its embedded hyperlinks include the internal production/tracking links and two internal Google Docs. The `test_pack.py` docs test skips gracefully when the DOCX is absent, so a fresh public clone still passes the full suite.
 
 ## 3. Dependency & environment verification
 

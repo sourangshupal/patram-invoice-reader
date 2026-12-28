@@ -200,8 +200,10 @@ against the local validator is a schema error, by design.
   single pages were sent.
 - ❓ Follow-up Q&A demos: `FOLLOWUP_PROMPTS.md` + `Followup_Prompts_and_Answers.json`
   (read questions to the model only).
-- 📋 Script timing/check values are in `docs/Patram_1.5_Advanced_Revised_Recording_Script.docx`;
-  the pack's own guide is `Patram_Advanced_Challenge_Pack/START_HERE.md`.
+- 📋 Script timings and check values are in the advanced recording script
+  (`docs/Patram_1.5_Advanced_Revised_Recording_Script.docx` — **kept locally,
+  not in the public repo**, since it contains production links); the pack's own
+  guide is `Patram_Advanced_Challenge_Pack/START_HERE.md`.
 
 ## ⚠️ Fixture provenance
 
@@ -238,7 +240,7 @@ patram-invoice-reader/
 ├── fixtures/                   # 🗝️ four synthetic regression JSONs (+ README)
 ├── responses/                  # 📥 genuine captures only (+ README)
 ├── workflows/                  # 🔀 all eight Mermaid sources
-├── docs/                       # 📄 updated spec + latest recording script (DOCX)
+├── docs/                       # 📄 updated implementation spec (script DOCX kept locally)
 └── Patram_Advanced_Challenge_Pack/  # 📦 11 advanced Playground-demo documents
     ├── documents/  prompts/  ground_truth/  page_images/
     └── START_HERE.md  FOLLOWUP_PROMPTS.md  Followup_Prompts_and_Answers.json
@@ -246,8 +248,9 @@ patram-invoice-reader/
 
 ## 🎬 Recording runbook (26-minute script)
 
-The authoritative sequence is
-[`docs/Patram_1.5_Advanced_Revised_Recording_Script.docx`](docs/Patram_1.5_Advanced_Revised_Recording_Script.docx).
+The authoritative sequence is the advanced revised recording script
+(`docs/Patram_1.5_Advanced_Revised_Recording_Script.docx` — kept locally, not in
+the public repo, because it contains the production/tracking links).
 Condensed:
 
 1. **00:00–07:00 — intro, diagrams, Playground setup** — open the electricity bill

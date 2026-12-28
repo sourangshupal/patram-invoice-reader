@@ -191,12 +191,17 @@ class WorkflowAndDocsTests(unittest.TestCase):
     def test_docs_contain_latest_script_and_spec(self) -> None:
         script = DOCS / "Patram_1.5_Advanced_Revised_Recording_Script.docx"
         spec = DOCS / "Patram_Advanced_Invoice_Reader_Implementation_Spec.md"
-        for path in (script, spec):
-            self.assertTrue(path.is_file(), f"missing {path}")
-            self.assertGreater(path.stat().st_size, 1000)
+        self.assertTrue(spec.is_file(), f"missing {spec}")
+        self.assertGreater(spec.stat().st_size, 1000)
         self.assertIn(
             "Advanced Invoice Reader", spec.read_text(encoding="utf-8")
         )
+        # The recording script DOCX is internal-only (contains tracking and
+        # production links); it is kept locally and not shipped in the public
+        # repository, so its absence must not fail the suite.
+        if not script.is_file():
+            self.skipTest("recording script DOCX kept locally, not in public repo")
+        self.assertGreater(script.stat().st_size, 1000)
 
 
 if __name__ == "__main__":
