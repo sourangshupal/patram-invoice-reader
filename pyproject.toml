@@ -1,0 +1,14 @@
+[project]
+name = "patram-invoice-reader"
+version = "0.1.0"
+description = "Demo invoice review with Patram Playground JSON"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pydantic>=2,<3",
+    "streamlit>=1,<2",
+    "pillow",
+    "pymupdf",
+]
+
+[tool.uv]
+package = false
