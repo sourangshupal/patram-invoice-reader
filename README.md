@@ -246,6 +246,31 @@ patram-invoice-reader/
     └── START_HERE.md  FOLLOWUP_PROMPTS.md  Followup_Prompts_and_Answers.json
 ```
 
+### 📁 What's in each folder (and who needs it)
+
+| Path | What's inside | You'll touch it for |
+|---|---|---|
+| `patram_client.py` | Extraction `PROMPT`, `LineItem`/`Invoice` models, `parse_invoice()`, `review_flags()`, `review_status()`, `draft_json()` | Section 7 walkthrough |
+| `validate_response.py` | CLI wrapper around the same functions (exit 0/2) | Section 7 demo runs |
+| `app.py` | Streamlit review UI, paste mode only | Section 8 demo |
+| `test_client.py` · `test_live_responses.py` | Unit + regression tests on the four fixtures (the historical filename is kept so the recorded command works) | `uv run python -m unittest -v test_client.py test_live_responses.py` |
+| `test_app.py` · `test_pack.py` | Streamlit interaction tests · asset/manifest/workflow/docs integrity tests | Full local verification |
+| `assets/` | The six original fictional inputs: `invoice_clean.png`, `invoice_blank_po.png`, `invoice_bad_total.png`, `invoice_blurred_number.png`, `invoice_phone_photo.jpg`, `visitor_chart.png` | Sections 7–8 + optional demos |
+| `reference/` | Five source answer keys (`expected_invoice_*.json`) + `visitor_chart.csv` — authored ground truth, not model output | Comparing captures in rehearsal |
+| `fixtures/` | Four **synthetic** regression JSONs (clean, blank-PO printed label, blank-PO canonical label, bad total) + README | Offline CLI/app demos |
+| `responses/` | README only until you save **genuine** Playground captures here (three standard filenames) | Recording with real model output |
+| `workflows/` | The eight Mermaid sources (`01`–`08`), importable in Excalidraw | Sections 2, 3, 9 diagrams |
+| `docs/` | The updated implementation spec; the recording-script DOCX is **kept locally** (contains production links) | Implementation reference |
+| `Patram_Advanced_Challenge_Pack/documents/` | 11 advanced inputs (6 PNG, 5 PDF) — dense GST, multipage, bilingual, handwriting-style, degraded scan, mixed bundle, discount/round-off, obscured, electricity bill ⭐, hospital, telecom | Sections 4–6 Playground demos |
+| `Patram_Advanced_Challenge_Pack/prompts/` | One full-schema extraction prompt per document | Pasted into fresh Playground chats |
+| `Patram_Advanced_Challenge_Pack/ground_truth/` | Source-data answer JSON per document — compare, never upload | Rehearsal cross-checks |
+| `Patram_Advanced_Challenge_Pack/page_images/` | Ordered PNG page renders for the 5 PDFs | Fallback when PDF upload is unavailable |
+| `…/START_HERE.md` · `FOLLOWUP_PROMPTS.md` · `Followup_Prompts_and_Answers.json` | Pack guide · follow-up questions · expected answers | Rehearsal prep |
+| `MANIFEST.sha256` | SHA-256 checksums for every supplied file (verified by `test_pack.py`) | Integrity checks |
+| `START_HERE.md` · `Rehearsal_Guide.txt` | Handoff overview · original simple-invoice prompts and expected values | Orientation + rehearsal |
+| `VERIFICATION_REPORT.md` | Machine-verified results (tests, CLI, Streamlit, assets, Mermaid) with PASS/NOT TESTED/BLOCKED statuses | Pre-recording checklist |
+| `pyproject.toml` · `uv.lock` · `.python-version` | Dependencies (pydantic v2, streamlit, pillow, pymupdf) · real lockfile · `3.13` | `uv sync` / `uv sync --locked` |
+
 ## 🎬 Recording runbook (26-minute script)
 
 The authoritative sequence is the advanced revised recording script
